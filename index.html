@@ -1,0 +1,350 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portfolio de Mamoutou</title>
+
+    <meta name="theme-color" content="#00ff88">
+    <meta name="description" content="Découvrez le portfolio de Mamoutou, développeur en formation.">
+
+    <link rel="manifest" href="./manifest.json">
+
+    <style>
+        * {
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #101820;
+            color: #f1f5f9;
+            transition: 0.3s;
+        }
+
+        body.clair {
+            background: #f4f7f9;
+            color: #17212b;
+        }
+
+        header {
+            padding: 18px;
+            background: #17232d;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        body.clair header {
+            background: #ffffff;
+        }
+
+        .logo {
+            color: #00ff88;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: inherit;
+            text-decoration: none;
+            margin: 6px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #00ff88;
+        }
+
+        button {
+            background: #00ff88;
+            color: #101820;
+            border: none;
+            padding: 11px 17px;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            margin: 5px;
+        }
+
+        .hero {
+            padding: 65px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, #17232d, #123b32);
+        }
+
+        body.clair .hero {
+            background: #e1f8ed;
+        }
+
+        .hero h1 {
+            font-size: 38px;
+            color: #00ff88;
+        }
+
+        .hero p {
+            line-height: 1.7;
+            max-width: 600px;
+            margin: 15px auto;
+        }
+
+        section {
+            padding: 45px 20px;
+            max-width: 950px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #00ff88;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .grille {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+        }
+
+        .carte {
+            background: #1b2934;
+            border: 1px solid #315044;
+            padding: 20px;
+            border-radius: 12px;
+        }
+
+        body.clair .carte {
+            background: white;
+            border-color: #b8ddca;
+        }
+
+        .carte h3 {
+            color: #00ff88;
+        }
+
+        .competence {
+            display: inline-block;
+            background: rgba(0, 255, 136, 0.12);
+            color: #00ff88;
+            padding: 10px 15px;
+            border-radius: 20px;
+            margin: 5px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 13px;
+            margin: 8px 0;
+            border-radius: 7px;
+            border: 1px solid #667;
+            background: transparent;
+            color: inherit;
+            font-size: 15px;
+        }
+
+        textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #17232d;
+            color: #aaa;
+        }
+
+        body.clair footer {
+            background: #e5e9ed;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            nav {
+                margin-top: 12px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Mamoutou.dev</div>
+
+    <nav>
+        <a href="#accueil">Accueil</a>
+        <a href="#apropos">À propos</a>
+        <a href="#competences">Compétences</a>
+        <a href="#projets">Projets</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button onclick="changerTheme()">Thème</button>
+</header>
+
+<main>
+
+    <div class="hero" id="accueil">
+        <h1>Bonjour, je suis Mamoutou 👋</h1>
+
+        <p>
+            Développeur informatique en formation,
+            passionné par Python, le développement Web,
+            les applications mobiles et la cybersécurité.
+        </p>
+
+        <a href="#projets">
+            <button>Découvrir mes projets</button>
+        </a>
+    </div>
+
+    <section id="apropos">
+        <h2>À propos de moi</h2>
+
+        <div class="carte">
+            <p>
+                Je suis un apprenant en développement informatique.
+                Mon objectif est de devenir développeur polyvalent
+                et de créer des applications utiles et modernes.
+            </p>
+
+            <p>📍 Bobo-Dioulasso, Burkina Faso</p>
+            <p>🎯 Objectif : devenir développeur professionnel.</p>
+        </div>
+    </section>
+
+    <section id="competences">
+        <h2>Mes compétences en apprentissage</h2>
+
+        <div style="text-align:center">
+            <span class="competence">Python</span>
+            <span class="competence">HTML</span>
+            <span class="competence">CSS</span>
+            <span class="competence">JavaScript</span>
+            <span class="competence">Termux</span>
+            <span class="competence">Cybersécurité</span>
+            <span class="competence">Développement mobile</span>
+        </div>
+    </section>
+
+    <section id="projets">
+        <h2>Mes projets</h2>
+
+        <div class="grille">
+
+            <div class="carte">
+                <h3>🐍 Caisse Boutique</h3>
+                <p>
+                    Projet Python pour calculer un panier
+                    et produire un ticket détaillé.
+                </p>
+            </div>
+
+            <div class="carte">
+                <h3>🔐 Coffre-fort MDP</h3>
+                <p>
+                    Projet de génération de mots de passe
+                    et de sauvegarde dans un fichier.
+                </p>
+            </div>
+
+            <div class="carte">
+                <h3>🤖 Robot Trieur</h3>
+                <p>
+                    Projet d'automatisation du classement
+                    de fichiers sur Android.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Me contacter</h2>
+
+        <div class="carte">
+            <form id="formulaire">
+
+                <label for="nom">Votre nom</label>
+                <input
+                    type="text"
+                    id="nom"
+                    placeholder="Entrez votre nom"
+                    required
+                >
+
+                <label for="message">Votre message</label>
+                <textarea
+                    id="message"
+                    placeholder="Écrivez votre message..."
+                    required
+                ></textarea>
+
+                <button type="submit">Préparer mon message</button>
+
+            </form>
+
+            <p id="confirmation"></p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Mamoutou - Mon Portfolio</p>
+    <p>Créé avec HTML, CSS et JavaScript.</p>
+</footer>
+
+<script>
+    function changerTheme() {
+        document.body.classList.toggle("clair");
+    }
+
+   document.getElementById("formulaire")
+    .addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        const nom = document.getElementById("nom").value.trim();
+        const message = document.getElementById("message").value.trim();
+
+        const confirmation = document.getElementById("confirmation");
+
+        if (!nom || !message) {
+            confirmation.textContent = "Remplis tous les champs.";
+            return;
+        }
+
+        const numero = "22655160889";
+
+        const texte = "Bonjour Mamoutou !\n"
+            + "Je m'appelle " + nom + ".\n"
+            + "Mon message : " + message;
+
+        const url = "https://wa.me/" + numero
+            + "?text=" + encodeURIComponent(texte);
+
+        confirmation.textContent = "Ouverture de WhatsApp...";
+
+        window.open(url, "_blank");
+    });
+            
+</script>
+
+</body>
+</html>
+
